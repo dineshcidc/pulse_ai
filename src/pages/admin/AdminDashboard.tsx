@@ -48,6 +48,7 @@ import AdminProbationModule from './probation/AdminProbationModule'
 import ProbationSettingsPage from './probation/ProbationSettingsPage'
 import NominationTemplatesModule from './spotlight/NominationTemplatesModule'
 import ResponseFormsModule from './spotlight/ResponseFormsModule'
+import BiometricAttendanceModule from './biometric/BiometricAttendanceModule'
 
 const PAGE_LABELS: Record<string, string> = {
   'my-profile':           'My Profile',
@@ -63,6 +64,7 @@ const PAGE_LABELS: Record<string, string> = {
   'pending-timesheets':   'Pending Timesheets',
   'pending-approvals':    'Pending Approvals',
   'timesheet-policies':   'Timesheet Policies',
+  'biometric-attendance': 'Biometric Attendance',
   'department-management':'Department',
   'project-setup':        'Projects',
   'team-allocation':      'Team Allocation',
@@ -185,6 +187,7 @@ function PageContent({ activeItem, onNavigate, onOpenBuilder }: { activeItem: st
   if (activeItem === 'probation-settings')        return <ProbationSettingsPage />
   if (activeItem === 'nomination-templates')      return <NominationTemplatesModule />
   if (activeItem === 'response-forms')            return <ResponseFormsModule />
+  if (activeItem === 'biometric-attendance')      return <BiometricAttendanceModule />
   return <ComingSoon id={activeItem} />
 }
 

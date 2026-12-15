@@ -22,6 +22,7 @@ import {
   LayoutTemplate,
   ShieldCheck,
   Sparkles,
+  Fingerprint,
 } from 'lucide-react'
 
 
@@ -273,6 +274,7 @@ function buildAdminNav(): NavSection[] {
             { id: 'timesheet-policies',  label: 'Timesheet Policies'  },
           ],
         },
+        { id: 'biometric-attendance', label: 'Biometric Attendance', Icon: Fingerprint },
       ],
     },
     {
